@@ -1,0 +1,23 @@
+# Firebase - NEVER commit this
+serviceAccountKey.json
+serviceAccountKey.json.json
+# Dependencies
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment & secrets
+.env
+.env.local
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
